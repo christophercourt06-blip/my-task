@@ -62,3 +62,4 @@
 - Commit #61: Refactored comment in utils.py for clarity
 - Commit #62: Improved error handling in grade report
 - Commit #63: Added new test case for partial grading
+- Commit #64: Minor documentation update in reference_plan.md
