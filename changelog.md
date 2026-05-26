@@ -21,3 +21,4 @@
 - Commit #20: Added edge-case test for zero weights
 - Commit #21: Refactored comment in utils.py for clarity
 - Commit #22: Improved error handling in grade report
+- Commit #23: Added new test case for partial grading
