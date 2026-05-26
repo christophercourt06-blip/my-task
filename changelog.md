@@ -27,3 +27,4 @@
 - Commit #26: Refactored comment in utils.py for clarity
 - Commit #27: Improved error handling in grade report
 - Commit #28: Added new test case for partial grading
+- Commit #29: Minor documentation update in reference_plan.md
