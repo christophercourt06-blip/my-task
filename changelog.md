@@ -9,3 +9,4 @@
 - Commit #8: Added new test case for partial grading
 - Commit #9: Minor documentation update in reference_plan.md
 - Commit #10: Added edge-case test for zero weights
+- Commit #11: Refactored comment in utils.py for clarity
