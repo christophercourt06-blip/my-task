@@ -71,3 +71,4 @@
 - Commit #70: Added edge-case test for zero weights
 - Commit #71: Refactored comment in utils.py for clarity
 - Commit #72: Improved error handling in grade report
+- Commit #73: Added new test case for partial grading
