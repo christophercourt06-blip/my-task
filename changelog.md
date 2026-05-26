@@ -20,3 +20,4 @@
 - Commit #19: Minor documentation update in reference_plan.md
 - Commit #20: Added edge-case test for zero weights
 - Commit #21: Refactored comment in utils.py for clarity
+- Commit #22: Improved error handling in grade report
