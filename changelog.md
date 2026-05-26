@@ -65,3 +65,4 @@
 - Commit #64: Minor documentation update in reference_plan.md
 - Commit #65: Added edge-case test for zero weights
 - Commit #66: Refactored comment in utils.py for clarity
+- Commit #67: Improved error handling in grade report
