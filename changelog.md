@@ -73,3 +73,4 @@
 - Commit #72: Improved error handling in grade report
 - Commit #73: Added new test case for partial grading
 - Commit #74: Minor documentation update in reference_plan.md
+- Commit #75: Added edge-case test for zero weights
